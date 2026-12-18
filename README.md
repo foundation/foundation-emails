@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Emails continues as [Inky](https://github.com/foundation/inky), which includes the responsive email CSS and CSS inlining.
+
 # [Foundation for Emails](https://get.foundation/emails)
 
 [![npm version badge](https://img.shields.io/npm/v/foundation-emails.svg)](https://www.npmjs.org/package/foundation-emails)
